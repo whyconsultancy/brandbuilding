@@ -1,0 +1,2210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- ── Primary Meta ── -->
+  <title>WHY. Consultancy | Brand Strategy, SEO & Website Design</title>
+  <meta name="description" content="WHY. Consultancy is a full-service brand and digital consultancy specializing in brand vision, strategy, SEO, logo design, and website building. 15+ years of experience."/>
+  <meta name="keywords" content="brand strategy, SEO, logo design, website building, brand awareness, digital consultancy, WHY Consultancy"/>
+  <meta name="author" content="WHY. Consultancy"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://www.whyconsultancy.com/"/>
+
+  <!-- ── Open Graph (Facebook, LinkedIn previews) ── -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.whyconsultancy.com/"/>
+  <meta property="og:title" content="WHY. Consultancy | Brand Strategy, SEO & Website Design"/>
+  <meta property="og:description" content="We help brands clarify their vision, amplify their presence, and build businesses that stand the test of time. Strategy, SEO, and design — all under one roof."/>
+  <meta property="og:image" content="https://www.whyconsultancy.com/og-image.jpg"/>
+
+  <!-- ── Twitter Card ── -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:url" content="https://www.whyconsultancy.com/"/>
+  <meta name="twitter:title" content="WHY. Consultancy | Brand Strategy, SEO & Website Design"/>
+  <meta name="twitter:description" content="We help brands clarify their vision, amplify their presence, and build businesses that stand the test of time."/>
+  <meta name="twitter:image" content="https://www.whyconsultancy.com/og-image.jpg"/>
+
+  <!-- ── Favicon (SVG inline as data URI) ── -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%232e5939'/><text x='50' y='72' font-family='serif' font-weight='900' font-size='58' text-anchor='middle' fill='white'>W</text></svg>"/>
+
+  <!-- ── Fonts ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet">
+
+  <!-- ── Schema.org Structured Data ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "WHY. Consultancy",
+    "description": "Full-service brand and digital consultancy specializing in brand strategy, SEO, logo design, and website building.",
+    "url": "https://www.whyconsultancy.com",
+    "founders": [
+      { "@type": "Person", "name": "Alexandra Hoover" },
+      { "@type": "Person", "name": "Mario Hoover" }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/alexandravhoover"
+    ],
+    "serviceType": ["Brand Strategy", "SEO", "Logo Design", "Website Design", "Brand Awareness"]
+  }
+  </script>
+  <style>
+    :root {
+      --cream:   #f5f5f0;
+      --green:   #2e5939;
+      --green-mid: #3a6e48;
+      --green-light: #d4e6da;
+      --green-dark: #1a3d2a;
+      --white:   #ffffff;
+      --text:    #2e5939;
+      --text-soft: rgba(46,89,57,0.55);
+      --border:  rgba(46,89,57,0.12);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--text);
+      font-family: 'Raleway', sans-serif;
+      font-weight: 400;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ── PAGE SYSTEM ── */
+    .page { display: none; min-height: 100vh; }
+    .page.active { display: block; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      padding: 0 60px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: 1;
+    }
+
+    .nav-logo .why {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: 28px;
+      letter-spacing: -2px;
+      color: var(--green);
+      line-height: 1;
+    }
+
+    .nav-logo .tagline {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 300;
+      font-size: 8px;
+      letter-spacing: 4px;
+      color: var(--text-soft);
+      text-transform: uppercase;
+      margin-top: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      text-decoration: none;
+      cursor: pointer;
+      transition: color 0.2s;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px; left: 0; right: 0;
+      height: 1px;
+      background: var(--green);
+      transform: scaleX(0);
+      transition: transform 0.2s;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--green);
+    }
+
+    .nav-links a:hover::after, .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-cta {
+      background: var(--green) !important;
+      color: var(--cream) !important;
+      padding: 10px 24px !important;
+      letter-spacing: 2px !important;
+      transition: background 0.2s !important;
+    }
+
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { background: var(--green-dark) !important; }
+
+    /* ── PAGE WRAPPER ── */
+    .page-content {
+      padding-top: 72px;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: calc(100vh - 72px);
+      background: var(--green);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      padding: 80px 60px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: 'WHY.';
+      position: absolute;
+      right: -40px;
+      bottom: -80px;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: 320px;
+      color: rgba(255,255,255,0.04);
+      letter-spacing: -12px;
+      pointer-events: none;
+      line-height: 1;
+    }
+
+    .hero-left {
+      z-index: 1;
+    }
+
+    .hero-eyebrow {
+      font-weight: 300;
+      font-size: 11px;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 28px;
+    }
+
+    .hero-title {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: clamp(56px, 8vw, 96px);
+      line-height: 0.92;
+      letter-spacing: -4px;
+      color: var(--white);
+      margin-bottom: 32px;
+    }
+
+    .hero-sub {
+      font-weight: 300;
+      font-size: 18px;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.7);
+      max-width: 440px;
+      margin-bottom: 48px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--cream);
+      color: var(--green);
+      padding: 14px 36px;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background: var(--green-light);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: rgba(255,255,255,0.8);
+      padding: 14px 36px;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      border: 1px solid rgba(255,255,255,0.3);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-outline:hover {
+      border-color: rgba(255,255,255,0.7);
+      color: white;
+    }
+
+    .hero-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 24px;
+      z-index: 1;
+    }
+
+    .hero-stat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      width: 100%;
+      max-width: 380px;
+    }
+
+    .hero-stat {
+      background: rgba(255,255,255,0.06);
+      padding: 28px 24px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .hero-stat .num {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: 36px;
+      letter-spacing: -2px;
+      color: white;
+      line-height: 1;
+    }
+
+    .hero-stat .stat-label {
+      font-weight: 300;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: rgba(255,255,255,0.5);
+      text-transform: uppercase;
+      margin-top: 6px;
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      padding: 100px 60px;
+    }
+
+    .section-eyebrow {
+      font-weight: 300;
+      font-size: 10px;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: clamp(36px, 5vw, 60px);
+      letter-spacing: -2px;
+      color: var(--green);
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
+
+    .section-body {
+      font-weight: 300;
+      font-size: 17px;
+      line-height: 1.8;
+      color: var(--text-soft);
+      max-width: 600px;
+    }
+
+    /* ── SERVICES GRID ── */
+    .services-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+      margin-bottom: 80px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+    }
+
+    .service-card {
+      background: var(--white);
+      padding: 44px 36px;
+      border: 1px solid var(--border);
+      transition: all 0.3s;
+      cursor: pointer;
+    }
+
+    .service-card:hover {
+      background: var(--green);
+      border-color: var(--green);
+    }
+
+    .service-card:hover .service-icon,
+    .service-card:hover .service-name,
+    .service-card:hover .service-desc {
+      color: var(--white);
+    }
+
+    .service-card:hover .service-icon {
+      color: rgba(255,255,255,0.6);
+    }
+
+    .service-icon {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: var(--text-soft);
+      transition: color 0.3s;
+    }
+
+    .service-name {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+      color: var(--green);
+      margin-bottom: 12px;
+      transition: color 0.3s;
+    }
+
+    .service-desc {
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text-soft);
+      transition: color 0.3s;
+    }
+
+    /* ── ABOUT SECTION ON HOME ── */
+    .home-about {
+      background: var(--green-dark);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .home-about .section-title,
+    .home-about .section-eyebrow,
+    .home-about .section-body {
+      color: var(--white);
+    }
+
+    .home-about .section-eyebrow {
+      color: rgba(255,255,255,0.4);
+    }
+
+    .home-about .section-body {
+      color: rgba(255,255,255,0.65);
+    }
+
+    .about-features {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .about-feature {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .about-feature-line {
+      width: 2px;
+      height: 48px;
+      background: rgba(255,255,255,0.2);
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+
+    .about-feature-text h4 {
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 1px;
+      color: white;
+      margin-bottom: 4px;
+    }
+
+    .about-feature-text p {
+      font-weight: 300;
+      font-size: 14px;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.6;
+    }
+
+    /* ── BLOG GRID ── */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      margin-top: 60px;
+    }
+
+    .blog-card {
+      background: var(--white);
+      padding: 36px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(46,89,57,0.1);
+    }
+
+    .blog-tag {
+      font-weight: 700;
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--green);
+      background: var(--green-light);
+      padding: 4px 10px;
+      display: inline-block;
+      margin-bottom: 16px;
+    }
+
+    .blog-title {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 700;
+      font-size: 17px;
+      line-height: 1.4;
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+
+    .blog-excerpt {
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text-soft);
+      margin-bottom: 20px;
+    }
+
+    .blog-date {
+      font-weight: 600;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-soft);
+    }
+
+    /* ── CTA BANNER ── */
+    .cta-banner {
+      background: var(--green);
+      padding: 80px 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .cta-banner h2 {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: clamp(28px, 4vw, 48px);
+      letter-spacing: -2px;
+      color: white;
+      max-width: 500px;
+      line-height: 1.1;
+    }
+
+    .btn-cream {
+      background: var(--cream);
+      color: var(--green);
+      padding: 16px 40px;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+
+    .btn-cream:hover { background: white; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--green-dark);
+      padding: 80px 60px 40px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 60px;
+      margin-bottom: 60px;
+    }
+
+    .footer-logo .why {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: 42px;
+      letter-spacing: -3px;
+      color: white;
+      line-height: 1;
+    }
+
+    .footer-logo .sub {
+      font-weight: 200;
+      font-size: 10px;
+      letter-spacing: 5px;
+      color: rgba(255,255,255,0.4);
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    .footer-desc {
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.45);
+      margin-top: 20px;
+    }
+
+    .footer-col h4 {
+      font-weight: 700;
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 20px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-col ul li a {
+      font-weight: 300;
+      font-size: 14px;
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+
+    .footer-col ul li a:hover { color: white; }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-bottom p {
+      font-weight: 300;
+      font-size: 12px;
+      color: rgba(255,255,255,0.3);
+      letter-spacing: 1px;
+    }
+
+    /* ── ABOUT PAGE ── */
+    .page-hero {
+      background: var(--green);
+      padding: 120px 60px 80px;
+    }
+
+    .page-hero .section-eyebrow { color: rgba(255,255,255,0.4); }
+    .page-hero .section-title { color: white; margin-bottom: 20px; }
+    .page-hero .section-body { color: rgba(255,255,255,0.65); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+      padding: 100px 60px;
+    }
+
+    .about-values {
+      padding: 0 60px 100px;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      margin-top: 48px;
+    }
+
+    .value-card {
+      background: var(--white);
+      padding: 40px 32px;
+      border: 1px solid var(--border);
+    }
+
+    .value-num {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: 48px;
+      letter-spacing: -3px;
+      color: var(--green-light);
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+
+    .value-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--green);
+      margin-bottom: 10px;
+    }
+
+    .value-desc {
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text-soft);
+    }
+
+    /* ── SERVICES PAGE ── */
+    .services-page-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+      padding: 0 60px 100px;
+    }
+
+    .service-full-card {
+      background: var(--white);
+      padding: 52px 44px;
+      border: 1px solid var(--border);
+      transition: all 0.3s;
+    }
+
+    .service-full-card:hover {
+      background: var(--green);
+      border-color: var(--green);
+    }
+
+    .service-full-card:hover * { color: rgba(255,255,255,0.85) !important; }
+    .service-full-card:hover .service-full-name { color: white !important; }
+
+    .service-full-name {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      letter-spacing: -0.5px;
+      color: var(--green);
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .service-full-desc {
+      font-weight: 300;
+      font-size: 15px;
+      line-height: 1.8;
+      color: var(--text-soft);
+      margin-bottom: 24px;
+    }
+
+    .service-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .service-bullets li {
+      font-weight: 400;
+      font-size: 13px;
+      color: var(--text-soft);
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .service-bullets li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-weight: 300;
+    }
+
+    /* ── CONTACT PAGE ── */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      padding: 80px 60px;
+      align-items: start;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .form-group label {
+      font-weight: 600;
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--text-soft);
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 14px 18px;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      color: var(--green);
+      outline: none;
+      transition: border-color 0.2s;
+      width: 100%;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--green);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 140px; }
+
+    .btn-submit {
+      background: var(--green);
+      color: var(--cream);
+      padding: 16px 40px;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      align-self: flex-start;
+      transition: background 0.2s;
+    }
+
+    .btn-submit:hover { background: var(--green-dark); }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .contact-item h4 {
+      font-weight: 700;
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      margin-bottom: 8px;
+    }
+
+    .contact-item p {
+      font-weight: 400;
+      font-size: 16px;
+      color: var(--green);
+    }
+
+    /* ── BLOG PAGE ── */
+    .blog-page-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      padding: 0 60px 100px;
+    }
+
+    .blog-card-full {
+      background: var(--white);
+      padding: 40px 36px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .blog-card-full:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(46,89,57,0.08);
+    }
+
+    /* ── ABOUT US PAGE ── */
+    .team-section {
+      padding: 100px 60px;
+      background: var(--white);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      margin-top: 60px;
+    }
+
+    .team-card {
+      background: var(--cream);
+      padding: 44px 36px;
+      border: 1px solid var(--border);
+    }
+
+    .team-avatar {
+      width: 64px;
+      height: 64px;
+      background: var(--green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      color: white;
+      letter-spacing: -1px;
+    }
+
+    .team-name {
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--green);
+      margin-bottom: 4px;
+    }
+
+    .team-role {
+      font-weight: 300;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      margin-bottom: 16px;
+    }
+
+    .team-bio {
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text-soft);
+    }
+
+    /* ── DIVIDER ── */
+    .divider {
+      width: 60px;
+      height: 2px;
+      background: var(--green);
+      margin: 20px 0;
+      opacity: 0.3;
+    }
+
+    /* ── FADE IN ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-in {
+      animation: fadeUp 0.7s ease both;
+    }
+
+    .fade-in-2 { animation-delay: 0.15s; }
+    .fade-in-3 { animation-delay: 0.3s; }
+    .fade-in-4 { animation-delay: 0.45s; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      nav { padding: 0 24px; }
+      .nav-links { gap: 16px; }
+      section, .cta-banner, footer { padding: 60px 24px; }
+      .hero { grid-template-columns: 1fr; padding: 60px 24px; }
+      .hero-right { display: none; }
+      .services-intro, .home-about, .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+      .services-grid, .blog-grid, .values-grid, .services-page-grid, .blog-page-grid, .team-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+      .form-row { grid-template-columns: 1fr; }
+      .page-hero, .about-grid, .about-values, .services-page-grid, .contact-grid, .blog-page-grid, .team-section { padding-left: 24px; padding-right: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ NAV ══ -->
+  <nav>
+    <div class="nav-logo" onclick="showPage('home')">
+      <div class="why">WHY.</div>
+      <div class="tagline">Consultancy</div>
+    </div>
+    <ul class="nav-links">
+      <li><a onclick="showPage('home')" class="active" id="nav-home">Home</a></li>
+      <li><a onclick="showPage('about')" id="nav-about">About</a></li>
+      <li><a onclick="showPage('about-us')" id="nav-about-us">About Us</a></li>
+      <li><a onclick="showPage('portfolio')" id="nav-portfolio">Our Work</a></li>
+      <li><a onclick="showPage('services')" id="nav-services">Services</a></li>
+      <li><a onclick="showPage('blog')" id="nav-blog">Blog</a></li>
+      <li><a onclick="showPage('contact')" id="nav-contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════════════════════════
+       HOME PAGE
+  ══════════════════════════════ -->
+  <div id="page-home" class="page active">
+    <div class="page-content">
+
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-left">
+          <p class="hero-eyebrow fade-in">Brand Vision · Strategy · Growth</p>
+          <h1 class="hero-title fade-in fade-in-2">Every business<br>needs to ask<br><em style="font-style:italic;color:rgba(255,255,255,0.5);">WHY.</em></h1>
+          <p class="hero-sub fade-in fade-in-3">We help brands clarify their vision, amplify their presence, and build businesses that stand the test of time. Strategy, SEO, design — all under one roof.</p>
+          <div class="hero-buttons fade-in fade-in-4">
+            <button class="btn-primary" onclick="showPage('services')">Our Services</button>
+            <button class="btn-outline" onclick="showPage('contact')">Get in Touch</button>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-stat-grid">
+            <div class="hero-stat">
+              <div class="num">100+</div>
+              <div class="stat-label">Brands Transformed</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">5★</div>
+              <div class="stat-label">Client Rating</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">SEO</div>
+              <div class="stat-label">Proven Results</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">360°</div>
+              <div class="stat-label">Brand Strategy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services Preview -->
+      <section>
+        <div class="services-intro">
+          <div>
+            <p class="section-eyebrow">What We Do</p>
+            <h2 class="section-title">Your vision.<br>Our expertise.</h2>
+          </div>
+          <p class="section-body">Every business we work with is unique. That's why we build tailored strategies that align with your goals, your audience, and your market — delivering solutions that drive real, measurable results.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card" onclick="showPage('svc-brand-strategy')" style="cursor:pointer;">
+            <div class="service-icon">◈</div>
+            <div class="service-name">Brand Vision & Strategy</div>
+            <div class="service-desc">Clarify your purpose and define a strategy that aligns your team, your message, and your market.</div>
+          </div>
+          <div class="service-card" onclick="showPage('svc-brand-awareness')" style="cursor:pointer;">
+            <div class="service-icon">◉</div>
+            <div class="service-name">Brand Awareness</div>
+            <div class="service-desc">Build recognition and trust with targeted campaigns that put your brand in front of the right audience.</div>
+          </div>
+          <div class="service-card" onclick="showPage('svc-seo')" style="cursor:pointer;">
+            <div class="service-icon">◎</div>
+            <div class="service-name">SEO</div>
+            <div class="service-desc">Climb the rankings with proven search strategies that drive organic traffic and qualified leads.</div>
+          </div>
+          <div class="service-card" onclick="showPage('svc-logo')" style="cursor:pointer;">
+            <div class="service-icon">◇</div>
+            <div class="service-name">Logo Design</div>
+            <div class="service-desc">Distinctive, memorable logos that visually define your brand and leave a lasting impression.</div>
+          </div>
+          <div class="service-card" onclick="showPage('svc-web')" style="cursor:pointer;">
+            <div class="service-icon">▷</div>
+            <div class="service-name">Website Building</div>
+            <div class="service-desc">Custom, high-performance websites designed to convert visitors into loyal customers.</div>
+          </div>
+          <div class="service-card" style="background:var(--green);border-color:var(--green);cursor:pointer;" onclick="showPage('services')">
+            <div class="service-icon" style="color:rgba(255,255,255,0.4);">→</div>
+            <div class="service-name" style="color:white;">View All Services</div>
+            <div class="service-desc" style="color:rgba(255,255,255,0.6);">Explore our full range of consulting and creative solutions.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Block -->
+      <div class="home-about" style="padding:100px 60px;">
+        <div>
+          <p class="section-eyebrow">Who We Are</p>
+          <h2 class="section-title">Built for brands that mean business.</h2>
+          <div class="divider"></div>
+          <p class="section-body">WHY. Consultancy is a full-service brand and digital consultancy. We partner with businesses at every stage — from startups finding their footing to established brands ready to evolve.</p>
+          <br>
+          <button class="btn-primary" style="margin-top:8px;" onclick="showPage('about')">Learn More About Us</button>
+        </div>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="about-feature-line"></div>
+            <div class="about-feature-text">
+              <h4>Tailored to You</h4>
+              <p>No cookie-cutter solutions. Every strategy is built around your unique goals, market, and voice.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-line"></div>
+            <div class="about-feature-text">
+              <h4>Results-Driven</h4>
+              <p>We measure success by your growth — in rankings, revenue, and brand recognition.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-line"></div>
+            <div class="about-feature-text">
+              <h4>End-to-End Support</h4>
+              <p>From initial strategy through launch and beyond, we're with you every step of the way.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-line"></div>
+            <div class="about-feature-text">
+              <h4>Creative Excellence</h4>
+              <p>Design and strategy working in harmony to create brands that are as beautiful as they are effective.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Preview -->
+      <section>
+        <p class="section-eyebrow">Latest Insights</p>
+        <h2 class="section-title">From the Blog</h2>
+        <div class="blog-grid">
+          <div class="blog-card" onclick="showPage('blog-1')">
+            <span class="blog-tag">Brand Strategy</span>
+            <div class="blog-title">Why Your Brand Vision Is the Foundation of Every Marketing Decision</div>
+            <div class="blog-excerpt">Without a clear vision, even the best marketing tactics fall flat. Here's how to define yours and build from it.</div>
+            <div class="blog-date">February 2026</div>
+          </div>
+          <div class="blog-card" onclick="showPage('blog-2')">
+            <span class="blog-tag">SEO</span>
+            <div class="blog-title">The SEO Basics Every Small Business Owner Needs to Know in 2026</div>
+            <div class="blog-excerpt">Search is evolving fast. We break down what's still working, what's changed, and where to focus your energy.</div>
+            <div class="blog-date">February 2026</div>
+          </div>
+          <div class="blog-card" onclick="showPage('blog-3')">
+            <span class="blog-tag">Design</span>
+            <div class="blog-title">Does Your Logo Tell the Right Story? What Great Brand Design Really Does</div>
+            <div class="blog-excerpt">A logo is more than a mark — it's the first chapter of your brand story. Here's what it should communicate.</div>
+            <div class="blog-date">January 2026</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <div class="cta-banner">
+        <h2>Ready to build something remarkable?</h2>
+        <button class="btn-cream" onclick="showPage('contact')">Schedule a Consultation</button>
+      </div>
+
+      <!-- Footer -->
+      <footer>
+        <div class="footer-grid">
+          <div>
+            <div class="footer-logo">
+              <div class="why">WHY.</div>
+              <div class="sub">Consultancy</div>
+            </div>
+            <p class="footer-desc">A full-service brand and digital consultancy helping businesses clarify their vision, grow their presence, and build lasting success.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a onclick="showPage('home')">Home</a></li>
+              <li><a onclick="showPage('about')">About</a></li>
+              <li><a onclick="showPage('services')">Services</a></li>
+              <li><a onclick="showPage('blog')">Blog</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a onclick="showPage('services')">Brand Strategy</a></li>
+              <li><a onclick="showPage('services')">Brand Awareness</a></li>
+              <li><a onclick="showPage('services')">SEO</a></li>
+              <li><a onclick="showPage('services')">Logo Design</a></li>
+              <li><a onclick="showPage('services')">Website Building</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <ul>
+              <li><a onclick="showPage('contact')">Contact Us</a></li>
+              <li><a onclick="showPage('contact')">Free Consultation</a></li>
+              <li><a>Instagram</a></li>
+              <li><a>LinkedIn</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>©2024 WHY. Consultancy. All Rights Reserved.</p>
+          <p>Privacy Policy · Accessibility</p>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       ABOUT PAGE
+  ══════════════════════════════ -->
+  <div id="page-about" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">About WHY.</p>
+        <h1 class="section-title">We believe every business deserves to know its WHY.</h1>
+        <p class="section-body">Founded on the belief that clarity drives growth, WHY. Consultancy partners with brands at every stage to define their purpose, sharpen their presence, and build for the long term.</p>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title">Strategy meets creativity.</h2>
+          <div class="divider"></div>
+          <p class="section-body">WHY. Consultancy was born from a simple observation: too many businesses invest in tactics without a clear strategy. We set out to change that — building a consultancy where vision, design, and digital expertise work together seamlessly.</p>
+          <br>
+          <p class="section-body">We work across industries, with businesses of all sizes, bringing the same level of care, creativity, and commitment to every engagement — whether it's a brand refresh or a complete digital transformation.</p>
+        </div>
+        <div>
+          <p class="section-eyebrow">Our Mission</p>
+          <h2 class="section-title">Clarity. Creativity. Growth.</h2>
+          <div class="divider"></div>
+          <p class="section-body">Our mission is simple: help businesses understand their WHY, then give them the tools, strategy, and creative assets to communicate it powerfully.</p>
+          <br>
+          <p class="section-body">We combine business consulting rigour with creative excellence — so your brand doesn't just look great, it works hard for your bottom line.</p>
+        </div>
+      </div>
+
+      <div class="about-values">
+        <p class="section-eyebrow">What Drives Us</p>
+        <h2 class="section-title">Our values.</h2>
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-num">01</div>
+            <div class="value-title">Clarity First</div>
+            <div class="value-desc">Every recommendation we make starts with a deep understanding of your business, your audience, and your goals.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-num">02</div>
+            <div class="value-title">Creative Integrity</div>
+            <div class="value-desc">We create work we're proud of — design and strategy that reflects your brand's truest identity.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-num">03</div>
+            <div class="value-title">Measurable Impact</div>
+            <div class="value-desc">We're not interested in vanity metrics. Our goal is real, tangible growth you can see and feel.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-banner">
+        <h2>Let's build your brand together.</h2>
+        <button class="btn-cream" onclick="showPage('contact')">Start the Conversation</button>
+      </div>
+
+      <footer>
+        <div class="footer-grid">
+          <div>
+            <div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div>
+            <p class="footer-desc">A full-service brand and digital consultancy helping businesses clarify their vision, grow their presence, and build lasting success.</p>
+          </div>
+          <div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div>
+          <div class="footer-col"><h4>Services</h4><ul><li><a>Brand Strategy</a></li><li><a>Brand Awareness</a></li><li><a>SEO</a></li><li><a>Logo Design</a></li><li><a>Website Building</a></li></ul></div>
+          <div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact Us</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       SERVICES PAGE
+  ══════════════════════════════ -->
+  <div id="page-services" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">What We Offer</p>
+        <h1 class="section-title">Services designed to grow your brand.</h1>
+        <p class="section-body">From strategy to execution, we offer a comprehensive suite of services tailored to where your business is today — and where you want it to go.</p>
+      </div>
+
+      <section style="padding-bottom:0;">
+        <p class="section-eyebrow">Our Services</p>
+        <h2 class="section-title">Everything your brand needs.</h2>
+      </section>
+
+      <div class="services-page-grid">
+        <div class="service-full-card" onclick="showPage('svc-brand-strategy')" style="cursor:pointer;">
+          <div class="service-full-name">Brand Vision & Strategy</div>
+          <div class="service-full-desc">A powerful brand starts with a clear vision. We work with you to define your purpose, position in the market, and the message that sets you apart — then build a strategy to bring it to life.</div>
+          <ul class="service-bullets">
+            <li>Brand discovery and positioning workshops</li>
+            <li>Mission, vision, and values development</li>
+            <li>Competitive market analysis</li>
+            <li>Messaging framework and brand voice</li>
+            <li>Go-to-market strategy</li>
+          </ul>
+        </div>
+        <div class="service-full-card" onclick="showPage('svc-brand-awareness')" style="cursor:pointer;">
+          <div class="service-full-name">Brand Awareness</div>
+          <div class="service-full-desc">Getting seen is only half the battle — getting remembered is the goal. We design and execute awareness campaigns that build recognition, trust, and loyalty with the audiences that matter most to your business.</div>
+          <ul class="service-bullets">
+            <li>Multi-channel awareness campaigns</li>
+            <li>Social media strategy and content</li>
+            <li>PR and media outreach</li>
+            <li>Influencer and partnership marketing</li>
+            <li>Performance tracking and reporting</li>
+          </ul>
+        </div>
+        <div class="service-full-card" onclick="showPage('svc-seo')" style="cursor:pointer;">
+          <div class="service-full-name">SEO — Search Engine Optimization</div>
+          <div class="service-full-desc">Be found when it matters. Our SEO approach combines technical expertise with smart content strategy to improve your rankings, drive qualified traffic, and turn searches into sales.</div>
+          <ul class="service-bullets">
+            <li>Technical SEO audit and optimization</li>
+            <li>Keyword research and strategy</li>
+            <li>On-page and off-page SEO</li>
+            <li>Content creation and optimization</li>
+            <li>Local SEO for brick-and-mortar businesses</li>
+            <li>Monthly reporting and performance monitoring</li>
+          </ul>
+        </div>
+        <div class="service-full-card" onclick="showPage('svc-logo')" style="cursor:pointer;">
+          <div class="service-full-name">Logo Design</div>
+          <div class="service-full-desc">Your logo is the face of your brand. We craft logos that are distinctive, timeless, and strategically designed to communicate your brand's identity at a glance — across every medium and format.</div>
+          <ul class="service-bullets">
+            <li>Brand discovery and concept development</li>
+            <li>Multiple design directions and revisions</li>
+            <li>Full brand identity package</li>
+            <li>Logo variations (primary, secondary, icon)</li>
+            <li>Brand guidelines document</li>
+            <li>All file formats for print and digital</li>
+          </ul>
+        </div>
+        <div class="service-full-card" onclick="showPage('svc-web')" style="cursor:pointer;">
+          <div class="service-full-name">Website Building</div>
+          <div class="service-full-desc">Your website is your hardest-working team member. We design and build custom websites that look exceptional, perform flawlessly, and are built to convert visitors into customers — from day one.</div>
+          <ul class="service-bullets">
+            <li>Custom design tailored to your brand</li>
+            <li>Mobile-first, responsive development</li>
+            <li>SEO-optimized architecture and content</li>
+            <li>E-commerce and booking integrations</li>
+            <li>CMS setup for easy content management</li>
+            <li>Speed, security, and accessibility optimization</li>
+          </ul>
+        </div>
+        <div class="service-full-card" style="background:var(--green-light);border-color:transparent;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+          <div style="font-family:'Raleway',sans-serif;font-weight:900;font-size:36px;letter-spacing:-2px;color:var(--green);margin-bottom:16px;">Not sure<br>where to start?</div>
+          <p style="font-weight:300;font-size:15px;color:var(--text-soft);margin-bottom:28px;max-width:260px;">Book a free consultation and we'll help you figure out the best path forward.</p>
+          <button class="btn-submit" onclick="showPage('contact')">Book a Free Call</button>
+        </div>
+      </div>
+
+      <div class="cta-banner" style="margin-top:2px;">
+        <h2>Every brand is different. Let's talk about yours.</h2>
+        <button class="btn-cream" onclick="showPage('contact')">Get a Free Consultation</button>
+      </div>
+
+      <footer>
+        <div class="footer-grid">
+          <div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div>
+          <div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li></ul></div>
+          <div class="footer-col"><h4>Services</h4><ul><li><a>Brand Strategy</a></li><li><a>SEO</a></li><li><a>Logo Design</a></li><li><a>Web Design</a></li></ul></div>
+          <div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       BLOG PAGE
+  ══════════════════════════════ -->
+  <div id="page-blog" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Insights & Ideas</p>
+        <h1 class="section-title">The WHY. Blog</h1>
+        <p class="section-body">Tips, strategies, and industry insights on brand building, SEO, design, and digital marketing — written for business owners who mean business.</p>
+      </div>
+
+      <section style="padding-bottom:0;">
+        <p class="section-eyebrow">Latest Posts</p>
+        <h2 class="section-title">Fresh from the team.</h2>
+      </section>
+
+      <div class="blog-page-grid">
+        <div class="blog-card-full" onclick="showPage('blog-1')">
+          <span class="blog-tag">Brand Strategy</span>
+          <div class="blog-title">Why Your Brand Vision Is the Foundation of Every Marketing Decision</div>
+          <div class="blog-excerpt">Without a clear vision, even the best marketing tactics fall flat. Here's how to define yours and build a brand that grows with intention.</div>
+          <div class="blog-date">February 18, 2026</div>
+        </div>
+        <div class="blog-card-full" onclick="showPage('blog-2')">
+          <span class="blog-tag">SEO</span>
+          <div class="blog-title">The SEO Basics Every Small Business Owner Needs to Know in 2026</div>
+          <div class="blog-excerpt">Search is evolving fast. We break down what's still working, what's changed, and where to focus your energy right now.</div>
+          <div class="blog-date">February 10, 2026</div>
+        </div>
+        <div class="blog-card-full" onclick="showPage('blog-3')">
+          <span class="blog-tag">Design</span>
+          <div class="blog-title">Does Your Logo Tell the Right Story? What Great Brand Design Really Does</div>
+          <div class="blog-excerpt">A logo is more than a mark — it's the first chapter of your brand story. Here's what it should communicate and how to get it right.</div>
+          <div class="blog-date">January 28, 2026</div>
+        </div>
+        <div class="blog-card-full" onclick="showPage('blog-4')">
+          <span class="blog-tag">Website</span>
+          <div class="blog-title">5 Website Mistakes That Are Costing You Customers (And How to Fix Them)</div>
+          <div class="blog-excerpt">Your website might be turning visitors away without you knowing. Here are the most common issues — and exactly how to address them.</div>
+          <div class="blog-date">January 15, 2026</div>
+        </div>
+        <div class="blog-card-full" onclick="showPage('blog-5')">
+          <span class="blog-tag">Brand Awareness</span>
+          <div class="blog-title">How to Build Brand Awareness on a Budget Without Sacrificing Quality</div>
+          <div class="blog-excerpt">You don't need a massive budget to get noticed. These smart, cost-effective strategies can help you build a presence that sticks.</div>
+          <div class="blog-date">January 5, 2026</div>
+        </div>
+        <div class="blog-card-full" onclick="showPage('blog-6')">
+          <span class="blog-tag">Strategy</span>
+          <div class="blog-title">From Idea to Identity: The Complete Guide to Building a Brand From Scratch</div>
+          <div class="blog-excerpt">Starting a new business? Here's the step-by-step process we use with clients to build a brand identity that's built to last.</div>
+          <div class="blog-date">December 20, 2025</div>
+        </div>
+      </div>
+
+      <div class="cta-banner" style="margin-top:2px;">
+        <h2>Want expert eyes on your brand?</h2>
+        <button class="btn-cream" onclick="showPage('contact')">Let's Talk</button>
+      </div>
+
+      <footer>
+        <div class="footer-grid">
+          <div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div>
+          <div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div>
+          <div class="footer-col"><h4>Topics</h4><ul><li><a>Brand Strategy</a></li><li><a>SEO</a></li><li><a>Design</a></li><li><a>Website</a></li></ul></div>
+          <div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       CONTACT PAGE
+  ══════════════════════════════ -->
+  <div id="page-contact" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h1 class="section-title">Let's talk about<br>your brand.</h1>
+        <p class="section-body">Whether you're starting from scratch or ready to level up, we'd love to hear about your business. Fill out the form below and we'll be in touch within one business day.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <p class="section-eyebrow">Send a Message</p>
+          <h2 class="section-title" style="font-size:36px;margin-bottom:36px;">We'd love to hear from you.</h2>
+          <div class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="Jane"/>
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Smith"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="jane@yourbrand.com"/>
+            </div>
+            <div class="form-group">
+              <label>Business Name</label>
+              <input type="text" placeholder="Your Business Name"/>
+            </div>
+            <div class="form-group">
+              <label>I'm Interested In</label>
+              <select>
+                <option value="">Select a service...</option>
+                <option>Brand Vision & Strategy</option>
+                <option>Brand Awareness</option>
+                <option>SEO</option>
+                <option>Logo Design</option>
+                <option>Website Building</option>
+                <option>All of the Above</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Tell Us About Your Project</label>
+              <textarea placeholder="Share a little about your brand, your goals, and what you're looking for..."></textarea>
+            </div>
+            <button class="btn-submit">Send Message →</button>
+          </div>
+        </div>
+        <div class="contact-info">
+          <p class="section-eyebrow">Contact Info</p>
+          <h2 class="section-title" style="font-size:32px;margin-bottom:8px;">We're here to help.</h2>
+          <div class="divider"></div>
+          <div class="contact-item">
+            <h4>Email</h4>
+            <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="81e9e4ededeec1f6e9f8e2eeeff2f4edf5e0efe2f8afe2eeec">[email&#160;protected]</a></p>
+          </div>
+          <div class="contact-item">
+            <h4>Phone</h4>
+            <p>(000) 000-0000</p>
+          </div>
+          <div class="contact-item">
+            <h4>Hours</h4>
+            <p>Monday – Friday<br>9:00 AM – 6:00 PM</p>
+          </div>
+          <div class="contact-item">
+            <h4>Response Time</h4>
+            <p>We respond to all inquiries within one business day.</p>
+          </div>
+          <div style="background:var(--green);padding:36px;margin-top:16px;">
+            <div style="font-weight:700;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:12px;">Free Consultation</div>
+            <div style="font-family:'Raleway',sans-serif;font-weight:900;font-size:24px;letter-spacing:-1px;color:white;margin-bottom:12px;line-height:1.2;">Not sure what you need? Start here.</div>
+            <p style="font-weight:300;font-size:14px;color:rgba(255,255,255,0.65);line-height:1.7;">Book a complimentary 30-minute strategy call and let's figure out together how we can help your brand grow.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div class="footer-grid">
+          <div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div>
+          <div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div>
+          <div class="footer-col"><h4>Services</h4><ul><li><a>Brand Strategy</a></li><li><a>SEO</a></li><li><a>Logo Design</a></li><li><a>Web Design</a></li></ul></div>
+          <div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       SERVICE: BRAND VISION & STRATEGY
+  ══════════════════════════════ -->
+  <div id="page-svc-brand-strategy" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Our Services</p>
+        <h1 class="section-title">Brand Vision<br>& Strategy</h1>
+        <p class="section-body">A powerful brand starts with a clear vision. We help you define your purpose, your position, and the message that makes you unforgettable.</p>
+      </div>
+      <section style="background:var(--white);padding:100px 60px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;">
+          <div>
+            <p class="section-eyebrow">What It Is</p>
+            <h2 class="section-title">Clarity is your<br>competitive edge.</h2>
+            <div class="divider"></div>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">Most businesses know what they do. Fewer know why they do it — and fewer still can articulate it in a way that resonates with their audience. That's where we come in.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">Our Brand Vision & Strategy service is the foundation of everything we do. Before we design a logo, build a website, or launch an SEO campaign, we work with you to answer the most important question: WHY?</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);">Why does your business exist? Why should customers choose you? Why does your work matter? When you can answer those questions clearly and confidently, everything else — your marketing, your messaging, your design — becomes exponentially more powerful.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px;">
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);">
+              <div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Brand Discovery Workshop</div>
+              <p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">A deep-dive session to uncover your brand's core purpose, values, and differentiators.</p>
+            </div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);">
+              <div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Mission, Vision & Values</div>
+              <p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Articulate what your brand stands for in a way that aligns your team and attracts your ideal customers.</p>
+            </div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);">
+              <div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Competitive Positioning</div>
+              <p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Understand your market landscape and find the position where your brand can own the conversation.</p>
+            </div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);">
+              <div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Messaging Framework</div>
+              <p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">A clear, consistent voice and message that works across every channel and touchpoint.</p>
+            </div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);">
+              <div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Go-to-Market Strategy</div>
+              <p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">A practical roadmap for launching or relaunching your brand with confidence and momentum.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section style="padding:100px 60px;">
+        <p class="section-eyebrow">Who This Is For</p>
+        <h2 class="section-title" style="margin-bottom:48px;">Right for you if...</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px;">
+          <div style="background:var(--white);padding:36px;border:1px solid var(--border);"><p style="font-weight:300;font-size:15px;color:var(--text-soft);line-height:1.7;">You're starting a new business and want to build on a solid foundation from day one.</p></div>
+          <div style="background:var(--white);padding:36px;border:1px solid var(--border);"><p style="font-weight:300;font-size:15px;color:var(--text-soft);line-height:1.7;">You've been in business for years but your brand no longer feels like you — or isn't attracting the right clients.</p></div>
+          <div style="background:var(--white);padding:36px;border:1px solid var(--border);"><p style="font-weight:300;font-size:15px;color:var(--text-soft);line-height:1.7;">Your marketing feels scattered or inconsistent and you're not sure how to tie it all together.</p></div>
+        </div>
+      </section>
+      <div class="cta-banner"><h2>Ready to find your brand's WHY?</h2><button class="btn-cream" onclick="showPage('contact')">Book a Free Consultation</button></div>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-brand-awareness')">Brand Awareness</a></li><li><a onclick="showPage('svc-seo')">SEO</a></li><li><a onclick="showPage('svc-logo')">Logo Design</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       SERVICE: BRAND AWARENESS
+  ══════════════════════════════ -->
+  <div id="page-svc-brand-awareness" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Our Services</p>
+        <h1 class="section-title">Brand Awareness</h1>
+        <p class="section-body">Getting seen is only half the battle. Getting remembered is the goal. We design campaigns that put your brand in front of the right people — and keep it there.</p>
+      </div>
+      <section style="background:var(--white);padding:100px 60px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;">
+          <div>
+            <p class="section-eyebrow">What We Do</p>
+            <h2 class="section-title">Be known. Be remembered.<br>Be chosen.</h2>
+            <div class="divider"></div>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">You can have the best product or service in the world, but if nobody knows you exist, it doesn't matter. Brand awareness is about making sure the right people — your ideal customers — know exactly who you are, what you stand for, and why you're the right choice.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">We develop multi-channel awareness strategies that build recognition over time, not just quick spikes of attention. From social media presence to PR outreach, from content marketing to community building, we help you show up consistently and memorably.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);">Every awareness campaign we build starts with a deep understanding of your audience — where they are, what they care about, and what will make them stop scrolling and pay attention.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px;">
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Social Media Strategy</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Platform-specific strategies that grow your following and build genuine engagement with your audience.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Content Marketing</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Valuable, shareable content that positions you as an authority and keeps your audience coming back.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">PR & Media Outreach</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Strategic press and media relationships that amplify your brand's credibility and reach.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Influencer & Partnership Marketing</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Curated partnerships with voices your audience already trusts to accelerate brand recognition.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Performance Tracking</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Monthly reporting on reach, engagement, and brand lift so you can see the impact clearly.</p></div>
+          </div>
+        </div>
+      </section>
+      <div class="cta-banner"><h2>Ready to get your brand noticed?</h2><button class="btn-cream" onclick="showPage('contact')">Let's Talk</button></div>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-brand-awareness')">Brand Awareness</a></li><li><a onclick="showPage('svc-seo')">SEO</a></li><li><a onclick="showPage('svc-logo')">Logo Design</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       SERVICE: SEO
+  ══════════════════════════════ -->
+  <div id="page-svc-seo" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Our Services</p>
+        <h1 class="section-title">Search Engine<br>Optimization</h1>
+        <p class="section-body">Be found when it matters most. Our SEO strategies are built to improve your rankings, drive qualified traffic, and turn organic search into a reliable growth engine.</p>
+      </div>
+      <section style="background:var(--white);padding:100px 60px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;">
+          <div>
+            <p class="section-eyebrow">Why SEO Matters</p>
+            <h2 class="section-title">Show up where<br>your customers are searching.</h2>
+            <div class="divider"></div>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">Over 90% of online experiences start with a search engine. If your business isn't appearing on page one of Google for the terms your ideal customers are searching, you're invisible to them — and your competitors are getting the business instead.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">SEO is one of the highest-ROI marketing investments you can make. Unlike paid advertising, organic search traffic doesn't stop the moment you stop spending. Done well, SEO compounds over time — delivering more and more traffic, leads, and revenue month after month.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);">Our approach combines technical excellence with smart content strategy. We don't just optimize your website — we help you become the most relevant, trustworthy result for the searches that matter most to your business.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px;">
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Technical SEO Audit</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">A thorough review of your site's technical health — speed, structure, crawlability, and indexing.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Keyword Research & Strategy</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Identify the exact terms your ideal customers are searching and build a strategy to win them.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">On-Page Optimization</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Optimize every page — titles, meta descriptions, headers, content, and internal linking.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Content Strategy & Creation</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">SEO-driven content that answers your audience's questions and earns Google's trust.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Local SEO</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Dominate local search results and Google Maps for customers searching in your area.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Monthly Reporting</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Clear, jargon-free reports showing exactly how your rankings and traffic are improving.</p></div>
+          </div>
+        </div>
+      </section>
+      <div class="cta-banner"><h2>Ready to climb the rankings?</h2><button class="btn-cream" onclick="showPage('contact')">Get an SEO Consultation</button></div>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-brand-awareness')">Brand Awareness</a></li><li><a onclick="showPage('svc-seo')">SEO</a></li><li><a onclick="showPage('svc-logo')">Logo Design</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       SERVICE: LOGO DESIGN
+  ══════════════════════════════ -->
+  <div id="page-svc-logo" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Our Services</p>
+        <h1 class="section-title">Logo Design</h1>
+        <p class="section-body">Your logo is the face of your brand. We craft logos that are distinctive, timeless, and built to communicate your identity at a glance — across every format and medium.</p>
+      </div>
+      <section style="background:var(--white);padding:100px 60px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;">
+          <div>
+            <p class="section-eyebrow">Our Approach</p>
+            <h2 class="section-title">Design that works<br>as hard as you do.</h2>
+            <div class="divider"></div>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">A great logo isn't just a pretty mark — it's a strategic asset. It communicates your values, attracts your ideal customers, and sets the visual tone for your entire brand. Get it right and it will serve you for years. Get it wrong and it creates confusion at every turn.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">Our logo design process starts with strategy, not aesthetics. Before we put pen to paper (or cursor to screen), we spend time understanding your business, your audience, and what you want your brand to communicate. That foundation is what separates logos that look nice from logos that actually work.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);">The result is a logo that feels unmistakably yours — versatile enough to work across business cards, websites, signage, and social media, and strong enough to stand the test of time.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px;">
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Brand Discovery Session</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">We start by understanding your brand, your audience, and the impression you want to make.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Multiple Concepts</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">We present multiple distinct design directions so you can choose what resonates most.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Revisions & Refinement</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">We refine your chosen direction until it's exactly right — no rushing, no cutting corners.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Full Logo Suite</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Primary logo, secondary variations, icon/favicon, horizontal and stacked versions.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Brand Guidelines</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">A clear guide covering colors, typography, and logo usage rules for consistent application.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">All File Formats</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">PNG, SVG, PDF, and EPS files — everything you need for print, web, and everything in between.</p></div>
+          </div>
+        </div>
+      </section>
+      <div class="cta-banner"><h2>Ready for a logo that truly represents you?</h2><button class="btn-cream" onclick="showPage('contact')">Start Your Logo Project</button></div>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-brand-awareness')">Brand Awareness</a></li><li><a onclick="showPage('svc-seo')">SEO</a></li><li><a onclick="showPage('svc-logo')">Logo Design</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       SERVICE: WEBSITE BUILDING
+  ══════════════════════════════ -->
+  <div id="page-svc-web" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Our Services</p>
+        <h1 class="section-title">Website Building</h1>
+        <p class="section-body">Your website is your hardest-working team member — available 24/7 to attract, educate, and convert visitors into customers. We build sites that do exactly that.</p>
+      </div>
+      <section style="background:var(--white);padding:100px 60px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;">
+          <div>
+            <p class="section-eyebrow">What We Build</p>
+            <h2 class="section-title">Websites that look<br>great and perform.</h2>
+            <div class="divider"></div>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">Too many business websites look beautiful but don't actually convert. They're slow, hard to navigate, not optimized for search, and built without a clear strategy for turning visitors into customers. We build websites that solve all of that.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">Every site we create starts with your brand strategy and your business goals. We think about who your visitors are, what they need to feel and understand in order to take action, and how to guide them there in the most intuitive and compelling way possible.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);">The result is a website that is not only beautiful — it's fast, mobile-optimized, SEO-ready, and built to grow with your business.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px;">
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Custom Design</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Designed from scratch around your brand — no templates, no cookie-cutter layouts.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Mobile-First Development</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Responsive, fluid design that looks and works perfectly on every device and screen size.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">SEO-Optimized Architecture</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Built with best-practice SEO from the ground up so Google can find and rank your site.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">CMS Integration</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Easy-to-use content management so you can update your site without needing a developer.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">Speed & Performance</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Optimized for fast load times — because every second of delay costs you conversions.</p></div>
+            <div style="background:var(--cream);padding:32px;border:1px solid var(--border);"><div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:8px;">E-Commerce & Booking</div><p style="font-weight:300;font-size:14px;color:var(--text-soft);line-height:1.7;">Sell products, take bookings, and process payments seamlessly — all integrated into your site.</p></div>
+          </div>
+        </div>
+      </section>
+      <div class="cta-banner"><h2>Ready for a website that actually works for you?</h2><button class="btn-cream" onclick="showPage('contact')">Let's Build It</button></div>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-brand-awareness')">Brand Awareness</a></li><li><a onclick="showPage('svc-seo')">SEO</a></li><li><a onclick="showPage('svc-logo')">Logo Design</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       ABOUT US PAGE
+  ══════════════════════════════ -->
+  <div id="page-about-us" class="page">
+    <div class="page-content">
+
+      <!-- Hero -->
+      <div class="page-hero" style="position:relative;overflow:hidden;">
+        <div style="position:absolute;right:-60px;bottom:-60px;font-family:'Raleway',sans-serif;font-weight:900;font-size:260px;color:rgba(255,255,255,0.04);letter-spacing:-8px;line-height:1;pointer-events:none;">WHY.</div>
+        <p class="section-eyebrow">About Us</p>
+        <h1 class="section-title">15+ years of building<br>brands that mean business.</h1>
+        <p class="section-body">We're not just consultants — we're brand builders, business owners, and creatives who have lived every challenge our clients face. That's what makes us different.</p>
+      </div>
+
+      <!-- Our Story -->
+      <section style="background:var(--white);padding:100px 60px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;">
+          <div>
+            <p class="section-eyebrow">Our Story</p>
+            <h2 class="section-title">Built from experience.<br>Driven by purpose.</h2>
+            <div class="divider"></div>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">WHY. Consultancy was born from over 15 years of hands-on experience building and growing real businesses. We didn't start in a boardroom — we started in the trenches, running our own service-based companies, learning what works and what doesn't when it comes to brand identity, digital presence, and customer acquisition.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);margin-bottom:24px;">We own and operate two service businesses — Charleston Moving Company and Clutter Me Not Junk Removal — which means every strategy we recommend is one we've tested, refined, and proven ourselves. We know SEO because we've used it to grow our own businesses. We know brand awareness because we've built it from zero.</p>
+            <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);">That lived experience is what separates us from consultants who only talk theory. We bring real-world results to every client engagement.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px;">
+            <div style="background:var(--green);padding:44px 40px;">
+              <div style="font-family:'Raleway',sans-serif;font-weight:900;font-size:52px;letter-spacing:-3px;color:white;line-height:1;">15+</div>
+              <div style="font-weight:300;font-size:11px;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-top:8px;">Years of Experience</div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;">
+              <div style="background:var(--cream);padding:36px 32px;border:1px solid var(--border);">
+                <div style="font-family:'Raleway',sans-serif;font-weight:900;font-size:40px;letter-spacing:-2px;color:var(--green);line-height:1;">2</div>
+                <div style="font-weight:300;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--text-soft);margin-top:8px;">Businesses Owned</div>
+              </div>
+              <div style="background:var(--cream);padding:36px 32px;border:1px solid var(--border);">
+                <div style="font-family:'Raleway',sans-serif;font-weight:900;font-size:40px;letter-spacing:-2px;color:var(--green);line-height:1;">122K</div>
+                <div style="font-weight:300;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--text-soft);margin-top:8px;">IG Followers</div>
+              </div>
+            </div>
+            <div style="background:var(--cream);padding:36px 40px;border:1px solid var(--border);">
+              <div style="font-weight:700;font-size:13px;color:var(--green);margin-bottom:6px;">Our Own Brands</div>
+              <div style="display:flex;flex-direction:column;gap:6px;margin-top:4px;">
+                <a href="https://www.charlestonmovingcompany.com" target="_blank" style="font-weight:300;font-size:14px;color:var(--text-soft);text-decoration:none;display:flex;align-items:center;gap:8px;">
+                  <span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Charleston Moving Company
+                </a>
+                <a href="https://www.cluttermenotjunkremoval.com" target="_blank" style="font-weight:300;font-size:14px;color:var(--text-soft);text-decoration:none;display:flex;align-items:center;gap:8px;">
+                  <span style="width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;"></span>Clutter Me Not Junk Removal
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team -->
+      <section style="padding:100px 60px;">
+        <p class="section-eyebrow" style="text-align:center;">The Team</p>
+        <h2 class="section-title" style="text-align:center;margin-bottom:12px;">The people behind your brand's growth.</h2>
+        <p style="text-align:center;font-weight:300;font-size:16px;color:var(--text-soft);margin-bottom:60px;max-width:540px;margin-left:auto;margin-right:auto;">Two founders. One shared mission. Bringing together strategy, creativity, and technical expertise under one roof.</p>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;max-width:900px;margin:0 auto;">
+
+          <!-- Alexandra -->
+          <div style="background:var(--white);border:1px solid var(--border);overflow:hidden;">
+            <div style="background:var(--green);padding:48px 44px 40px;">
+              <div style="width:80px;height:80px;background:rgba(255,255,255,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-family:'Raleway',sans-serif;font-weight:900;font-size:28px;color:white;letter-spacing:-1px;">AH</div>
+              <div style="font-family:'Raleway',sans-serif;font-weight:900;font-size:24px;letter-spacing:-0.5px;color:white;margin-bottom:4px;">Alexandra Hoover</div>
+              <div style="font-weight:300;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.45);">Co-Founder · Growth Strategy & Marketing</div>
+            </div>
+            <div style="padding:40px 44px;">
+              <p style="font-weight:300;font-size:15px;line-height:1.85;color:var(--text-soft);margin-bottom:20px;">Alexandra brings a rare combination of strategic thinking and organic reach to every client she works with. With over 15 years of experience in brand building and marketing, she has grown her own Instagram following to 122,000 and built multiple successful businesses from the ground up.</p>
+              <p style="font-weight:300;font-size:15px;line-height:1.85;color:var(--text-soft);margin-bottom:28px;">As a published author and founder of Alexandra Hoover Ministry, Alex understands the power of authentic storytelling and community-driven growth. She brings that same energy and intentionality to every brand she helps build.</p>
+              <div style="display:flex;flex-direction:column;gap:10px;">
+                <div style="font-weight:700;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--text-soft);margin-bottom:4px;">Specialties</div>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                  <span style="background:var(--green-light);color:var(--green);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;">Growth Strategy</span>
+                  <span style="background:var(--green-light);color:var(--green);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;">Social Media</span>
+                  <span style="background:var(--green-light);color:var(--green);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;">Brand Awareness</span>
+                  <span style="background:var(--green-light);color:var(--green);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;">Content Strategy</span>
+                  <span style="background:var(--green-light);color:var(--green);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;">Authored Speaker</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mario -->
+          <div style="background:var(--white);border:1px solid var(--border);overflow:hidden;">
+            <div style="background:var(--green-dark);padding:48px 44px 40px;">
+              <div style="width:80px;height:80px;background:rgba(255,255,255,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-family:'Raleway',sans-serif;font-weight:900;font-size:28px;color:white;letter-spacing:-1px;">MH</div>
+              <div style="font-family:'Raleway',sans-serif;font-weight:900;font-size:24px;letter-spacing:-0.5px;color:white;margin-bottom:4px;">Mario Hoover</div>
+              <div style="font-weight:300;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.45);">Co-Founder · Web Development, Logos & Branding</div>
+            </div>
+            <div style="padding:40px 44px;">
+              <p style="font-weight:300;font-size:15px;line-height:1.85;color:var(--text-soft);margin-bottom:20px;">Mario is the creative and technical force behind WHY. He leads all website development, logo design, and visual brand identity work — crafting digital experiences that are both beautiful and built to perform.</p>
+              <p style="font-weight:300;font-size:15px;line-height:1.85;color:var(--text-soft);margin-bottom:28px;">With 15+ years of experience building brands and websites for businesses across industries, Mario brings a sharp eye for design and deep technical expertise to every project. His work is guided by one principle: great design is strategy made visible.</p>
+              <div style="display:flex;flex-direction:column;gap:10px;">
+                <div style="font-weight:700;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--text-soft);margin-bottom:4px;">Specialties</div>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                  <span style="background:var(--green-light);color:var(--green);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;">Website Development</span>
+                  <span style="background:var(--green-light);color:var(--green);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;">Logo Design</span>
+                  <span style="background:var(--green-light);color:var(--green);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;">Brand Identity</span>
+                  <span style="background:var(--green-light);color:var(--green);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;">UI/UX Design</span>
+                  <span style="background:var(--green-light);color:var(--green);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;">SEO Architecture</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Our Businesses -->
+      <section style="background:var(--white);padding:100px 60px;">
+        <p class="section-eyebrow">Proof in Practice</p>
+        <h2 class="section-title" style="margin-bottom:16px;">We don't just consult.<br>We build.</h2>
+        <p style="font-weight:300;font-size:16px;line-height:1.9;color:var(--text-soft);max-width:580px;margin-bottom:60px;">Every strategy we bring to our clients has been tested and proven in our own businesses first. We know what it takes because we do it every day.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px;">
+
+          <div style="background:var(--cream);padding:48px 40px;border:1px solid var(--border);">
+            <div style="font-weight:700;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--text-soft);margin-bottom:20px;">Service Business · Charleston, SC</div>
+            <h3 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:24px;letter-spacing:-1px;color:var(--green);margin-bottom:16px;line-height:1.2;">Charleston Moving Company</h3>
+            <p style="font-weight:300;font-size:14px;line-height:1.8;color:var(--text-soft);margin-bottom:28px;">A full-service moving company serving the greater Charleston area. Built from the ground up using the exact same brand strategy, SEO, and digital presence principles we bring to our clients.</p>
+            <a href="https://www.charlestonmovingcompany.com" target="_blank" style="font-weight:700;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--green);text-decoration:none;border-bottom:1px solid var(--green);padding-bottom:3px;">Visit Site →</a>
+          </div>
+
+          <div style="background:var(--green);padding:48px 40px;">
+            <div style="font-weight:700;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:20px;">Service Business · Charlotte, NC</div>
+            <h3 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:24px;letter-spacing:-1px;color:white;margin-bottom:16px;line-height:1.2;">Clutter Me Not Junk Removal</h3>
+            <p style="font-weight:300;font-size:14px;line-height:1.8;color:rgba(255,255,255,0.65);margin-bottom:28px;">A junk removal and hauling company serving the Charlotte, NC area, built with a strong digital brand presence. A live example of our SEO and brand awareness strategies driving real leads and real revenue.</p>
+            <a href="https://www.cluttermenotjunkremoval.com" target="_blank" style="font-weight:700;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.8);text-decoration:none;border-bottom:1px solid rgba(255,255,255,0.4);padding-bottom:3px;">Visit Site →</a>
+          </div>
+
+          <div style="background:var(--cream);padding:48px 40px;border:1px solid var(--border);">
+            <div style="font-weight:700;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--text-soft);margin-bottom:20px;">Author · Speaker · Ministry Founder</div>
+            <h3 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:24px;letter-spacing:-1px;color:var(--green);margin-bottom:16px;line-height:1.2;">Alexandra Hoover Ministry</h3>
+            <p style="font-weight:300;font-size:14px;line-height:1.8;color:var(--text-soft);margin-bottom:28px;">Alex is a published author, speaker, and founder of Alexandra Hoover Ministry — building an engaged community of 122K on Instagram through authentic storytelling and purposeful content.</p>
+            <a href="https://www.alexandravhoover.com" target="_blank" style="font-weight:700;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--green);text-decoration:none;border-bottom:1px solid var(--green);padding-bottom:3px;">Visit Site →</a>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="cta-banner"><h2>Ready to work with people who've been where you are?</h2><button class="btn-cream" onclick="showPage('contact')">Let's Talk</button></div>
+
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('about-us')">About Us</a></li><li><a onclick="showPage('portfolio')">Our Work</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-brand-awareness')">Brand Awareness</a></li><li><a onclick="showPage('svc-seo')">SEO</a></li><li><a onclick="showPage('svc-logo')">Logo Design</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       PORTFOLIO / OUR WORK PAGE
+  ══════════════════════════════ -->
+  <div id="page-portfolio" class="page">
+    <div class="page-content">
+
+      <div class="page-hero">
+        <p class="section-eyebrow">Our Work</p>
+        <h1 class="section-title">Websites we've built.<br>Results that speak.</h1>
+        <p class="section-body">Every site we build starts with strategy and ends with a high-performance digital presence. Here's a look at three brands we've had the privilege of building online.</p>
+      </div>
+
+      <section style="padding:100px 60px;">
+        <p class="section-eyebrow">Featured Projects</p>
+        <h2 class="section-title" style="margin-bottom:60px;">Built by WHY.</h2>
+
+        <!-- Project 1 -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-bottom:2px;">
+          <div style="background:var(--green);padding:64px 56px;display:flex;flex-direction:column;justify-content:center;">
+            <div style="font-weight:700;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:20px;">Project 01 · Service Business · Charlotte, NC</div>
+            <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:38px;letter-spacing:-2px;color:white;line-height:1.1;margin-bottom:20px;">Clutter Me Not<br>Junk Removal</h2>
+            <p style="font-weight:300;font-size:15px;line-height:1.85;color:rgba(255,255,255,0.65);margin-bottom:36px;">A full brand build for a junk removal company in Charlotte, NC. We handled the complete digital identity — from logo and color system to a conversion-optimized website built to rank locally and turn visitors into booked jobs.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px;">
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Logo Design</span>
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Website Build</span>
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Local SEO</span>
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Brand Identity</span>
+            </div>
+            <a href="https://www.cluttermenotjunkremoval.com" target="_blank" style="display:inline-flex;align-items:center;gap:10px;background:var(--cream);color:var(--green);font-family:'Raleway',sans-serif;font-weight:700;font-size:11px;letter-spacing:3px;text-transform:uppercase;text-decoration:none;padding:14px 28px;align-self:flex-start;transition:background 0.2s;">
+              Visit cluttermenotjunkremoval.com →
+            </a>
+          </div>
+          <div style="background:var(--green-light);min-height:420px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
+            <div style="position:absolute;inset:0;background:linear-gradient(135deg,var(--green-light) 0%,#b8d4c0 100%);"></div>
+            <div style="position:relative;z-index:1;text-align:center;padding:40px;">
+              <div style="font-family:'Raleway',sans-serif;font-weight:900;font-size:18px;letter-spacing:-0.5px;color:var(--green);margin-bottom:8px;">cluttermenotjunkremoval.com</div>
+              <div style="width:200px;height:1px;background:var(--green);opacity:0.2;margin:16px auto;"></div>
+              <div style="font-weight:300;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--text-soft);">Full Brand · Web · SEO</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-bottom:2px;">
+          <div style="background:var(--cream);min-height:420px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;border:1px solid var(--border);">
+            <div style="position:relative;z-index:1;text-align:center;padding:40px;">
+              <div style="font-family:'Raleway',sans-serif;font-weight:900;font-size:18px;letter-spacing:-0.5px;color:var(--green);margin-bottom:8px;">charlestonmovingcompany.com</div>
+              <div style="width:200px;height:1px;background:var(--green);opacity:0.2;margin:16px auto;"></div>
+              <div style="font-weight:300;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--text-soft);">Website · SEO · Brand Strategy</div>
+            </div>
+          </div>
+          <div style="background:var(--green-dark);padding:64px 56px;display:flex;flex-direction:column;justify-content:center;">
+            <div style="font-weight:700;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:20px;">Project 02 · Service Business</div>
+            <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:38px;letter-spacing:-2px;color:white;line-height:1.1;margin-bottom:20px;">Charleston<br>Moving Company</h2>
+            <p style="font-weight:300;font-size:15px;line-height:1.85;color:rgba(255,255,255,0.65);margin-bottom:36px;">A professional moving company serving the Charleston, SC area. We built their complete digital presence — a clean, fast website optimized to rank for high-intent local search terms and convert every visitor into an inquiry.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px;">
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Website Build</span>
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Local SEO</span>
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Brand Strategy</span>
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Conversion Optimization</span>
+            </div>
+            <a href="https://www.charlestonmovingcompany.com" target="_blank" style="display:inline-flex;align-items:center;gap:10px;background:var(--cream);color:var(--green);font-family:'Raleway',sans-serif;font-weight:700;font-size:11px;letter-spacing:3px;text-transform:uppercase;text-decoration:none;padding:14px 28px;align-self:flex-start;">
+              Visit charlestonmovingcompany.com →
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;">
+          <div style="background:var(--green);padding:64px 56px;display:flex;flex-direction:column;justify-content:center;">
+            <div style="font-weight:700;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:20px;">Project 03 · Personal Brand</div>
+            <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:38px;letter-spacing:-2px;color:white;line-height:1.1;margin-bottom:20px;">Alexandra<br>Hoover</h2>
+            <p style="font-weight:300;font-size:15px;line-height:1.85;color:rgba(255,255,255,0.65);margin-bottom:36px;">A personal brand website for author, speaker, and ministry founder Alexandra Hoover. Designed to reflect her authentic voice and serve as a hub for her books, speaking engagements, ministry, and growing social media community of 122K followers.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px;">
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Personal Brand</span>
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Website Design</span>
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Brand Identity</span>
+              <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);font-weight:600;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;">Author Platform</span>
+            </div>
+            <a href="https://www.alexandravhoover.com" target="_blank" style="display:inline-flex;align-items:center;gap:10px;background:var(--cream);color:var(--green);font-family:'Raleway',sans-serif;font-weight:700;font-size:11px;letter-spacing:3px;text-transform:uppercase;text-decoration:none;padding:14px 28px;align-self:flex-start;">
+              Visit alexandravhoover.com →
+            </a>
+          </div>
+          <div style="background:var(--green-light);min-height:420px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
+            <div style="position:relative;z-index:1;text-align:center;padding:40px;">
+              <div style="font-family:'Raleway',sans-serif;font-weight:900;font-size:18px;letter-spacing:-0.5px;color:var(--green);margin-bottom:8px;">alexandravhoover.com</div>
+              <div style="width:200px;height:1px;background:var(--green);opacity:0.2;margin:16px auto;"></div>
+              <div style="font-weight:300;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--text-soft);">Personal Brand · Author · Ministry</div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Bottom CTA -->
+      <section style="background:var(--white);padding:80px 60px;text-align:center;">
+        <p class="section-eyebrow" style="text-align:center;">Ready to be next?</p>
+        <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:clamp(32px,4vw,52px);letter-spacing:-2px;color:var(--green);margin-bottom:20px;line-height:1.1;">Let's build something you're proud of.</h2>
+        <p style="font-weight:300;font-size:16px;color:var(--text-soft);max-width:480px;margin:0 auto 36px;line-height:1.8;">Whether you need a brand-new website, a rebrand, or a full digital strategy — we'd love to talk about what's possible for your business.</p>
+        <button class="btn-submit" onclick="showPage('contact')">Start a Project</button>
+      </section>
+
+      <div class="cta-banner"><h2>Your brand deserves to be seen.</h2><button class="btn-cream" onclick="showPage('contact')">Get in Touch</button></div>
+
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('about-us')">About Us</a></li><li><a onclick="showPage('portfolio')">Our Work</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-brand-awareness')">Brand Awareness</a></li><li><a onclick="showPage('svc-seo')">SEO</a></li><li><a onclick="showPage('svc-logo')">Logo Design</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li><li><a>Instagram</a></li><li><a>LinkedIn</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       BLOG POST 1
+  ══════════════════════════════ -->
+  <div id="page-blog-1" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Brand Strategy · February 18, 2026</p>
+        <h1 class="section-title">Why Your Brand Vision Is the Foundation of Every Marketing Decision</h1>
+        <p class="section-body">Without a clear vision, even the best marketing tactics fall flat. Here's how to define yours and build a brand that grows with intention.</p>
+      </div>
+      <section style="background:var(--white);padding:80px 60px;">
+        <div style="max-width:760px;margin:0 auto;">
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">There's a reason some brands seem to effortlessly attract customers, generate word-of-mouth, and grow year after year — while others spend heavily on marketing with little to show for it. More often than not, the difference comes down to one thing: vision.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Brand vision isn't a mission statement you write once and forget. It's the living, breathing compass that guides every decision your business makes — from the colors on your website to the tone of your emails to the clients you choose to work with. When your vision is clear, everything aligns. When it's fuzzy, everything fights against itself.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">What Is a Brand Vision, Really?</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">A brand vision is your picture of the future — where you want your business to be, the impact you want to have, and the role you want to play in your customers' lives. It answers the question: if everything went perfectly, what would your brand look like in five or ten years?</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">That might sound abstract, but it has deeply practical implications. A clear vision tells you which opportunities to pursue and which to pass on. It tells you what to say yes to and what to say no to. It keeps your messaging consistent, your team aligned, and your marketing focused.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">Vision Shapes Every Marketing Decision</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Think about the last time you struggled with a marketing decision — a campaign that felt off, a piece of content that didn't land, or a rebrand that left you confused. Chances are, the root issue wasn't execution. It was a lack of clarity about what you were trying to communicate and why.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">When your vision is defined, decisions become easier. Should you post on TikTok or LinkedIn? Depends on your vision and your audience. Should you discount your services or hold your price? Depends on the brand you're building. Should you go minimal or bold with your design? Your vision tells you.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">How to Define Your Brand Vision</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Start by asking yourself three questions. First: what problem does my business truly solve, and for whom? Second: what does success look like for my customers after working with me? Third: what do I want people to feel and believe about my brand?</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Once you have clear answers, write them down in one or two sentences. Your vision statement doesn't need to be poetic — it needs to be true, specific, and inspiring. If it gives you energy when you read it, you're on the right track.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);">At WHY. Consultancy, brand vision is the first thing we work on with every client — because without it, everything else is just noise. If you're ready to find your brand's WHY, we'd love to help you get there.</p>
+          <div style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;">
+            <button class="btn-primary" style="background:var(--green);color:var(--cream);" onclick="showPage('svc-brand-strategy')">Learn About Brand Strategy</button>
+            <button class="btn-outline" style="border-color:var(--green);color:var(--green);" onclick="showPage('blog')">← Back to Blog</button>
+          </div>
+        </div>
+      </section>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-seo')">SEO</a></li><li><a onclick="showPage('svc-logo')">Logo Design</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       BLOG POST 2
+  ══════════════════════════════ -->
+  <div id="page-blog-2" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">SEO · February 10, 2026</p>
+        <h1 class="section-title">The SEO Basics Every Small Business Owner Needs to Know in 2026</h1>
+        <p class="section-body">Search is evolving fast. We break down what's still working, what's changed, and where to focus your energy right now.</p>
+      </div>
+      <section style="background:var(--white);padding:80px 60px;">
+        <div style="max-width:760px;margin:0 auto;">
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Search engine optimization has a reputation for being complicated, technical, and constantly changing. And while it's true that SEO evolves quickly, the fundamentals — the things that have always worked and will continue to work — are more accessible than most business owners realize.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">If you're a small business owner who wants to show up in Google but doesn't know where to start, this post is for you. We're breaking down the essentials — no jargon, no fluff, just what actually moves the needle in 2026.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">1. Google Wants to Rank the Most Helpful Content</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">This sounds simple, but it's the most important thing to understand about modern SEO. Google's goal is to connect people with the most useful, trustworthy answer to their question. If your website does that better than your competitors, Google will reward you with higher rankings.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">That means the foundation of good SEO isn't tricks or hacks — it's genuinely useful content, well-organized on a fast, accessible website. Start there and you're already ahead of most small businesses.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">2. Keywords Still Matter — But Context Matters More</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Targeting the right keywords is still essential — you need to know what your customers are searching and make sure your content speaks to those queries. But stuffing keywords into every paragraph is outdated. Google now understands the meaning behind searches, not just the words used.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Focus on creating content that thoroughly addresses topics your audience cares about. Use your target keywords naturally, but prioritize writing for people first and search engines second.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">3. Your Google Business Profile Is Your Secret Weapon</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">For local businesses, your Google Business Profile is arguably the most powerful SEO tool available — and it's completely free. Make sure yours is fully filled out with accurate hours, photos, services, and regular posts. Encourage satisfied customers to leave reviews. Respond to every review, positive or negative.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);">Local SEO is one of the fastest ways to see results, and a well-optimized Google Business Profile can have you showing up in the local pack within weeks. If you haven't claimed and optimized yours, do it today.</p>
+          <div style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;">
+            <button class="btn-primary" style="background:var(--green);color:var(--cream);" onclick="showPage('svc-seo')">Learn About Our SEO Services</button>
+            <button class="btn-outline" style="border-color:var(--green);color:var(--green);" onclick="showPage('blog')">← Back to Blog</button>
+          </div>
+        </div>
+      </section>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-seo')">SEO</a></li><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       BLOG POST 3
+  ══════════════════════════════ -->
+  <div id="page-blog-3" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Design · January 28, 2026</p>
+        <h1 class="section-title">Does Your Logo Tell the Right Story? What Great Brand Design Really Does</h1>
+        <p class="section-body">A logo is more than a mark — it's the first chapter of your brand story. Here's what it should communicate and how to get it right.</p>
+      </div>
+      <section style="background:var(--white);padding:80px 60px;">
+        <div style="max-width:760px;margin:0 auto;">
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">You have about seven seconds to make a first impression. For most businesses, the logo does a significant portion of that work — before a word is read, before a price is seen, before a conversation is had. What does yours say about you?</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Great logo design isn't about personal preference or following trends. It's about strategic communication. Every element — the typeface, the color, the shape, the spacing — sends a signal to your audience about who you are and what you stand for. When those signals are right, trust is built instantly. When they're wrong, people move on without knowing why.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">Your Logo Is a Promise</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Think of the most recognizable logos in the world. They don't just identify a company — they evoke a feeling, a set of associations, a promise about what you'll get. That level of resonance doesn't happen by accident. It's the result of intentional design rooted in a deep understanding of the brand's values and audience.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Your logo should do the same thing, at your scale. It should make your ideal customer feel immediately understood — like this brand gets them — and signal that you're a trustworthy, professional choice.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">The Most Common Logo Mistakes</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">The most common logo mistake is designing for the owner rather than the customer. What you personally find beautiful or impressive may not be what resonates with your audience. The second most common mistake is chasing trends — a logo that looks ultra-modern today can feel dated in two years.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">A third common mistake is complexity. The most effective logos work at any size — on a billboard and on a business card. If your logo loses its impact when it's shrunk down to a favicon, it needs to be simplified.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">What to Look for in a Logo Designer</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);">Look for a designer who asks questions before they show you anything. A good designer wants to understand your business, your customers, and your goals before putting pen to paper. If someone shows you logos in the first conversation, they're designing for aesthetics, not strategy. The best logo design is a discovery process — and the result is a mark that feels inevitable, like it couldn't have been anything else.</p>
+          <div style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;">
+            <button class="btn-primary" style="background:var(--green);color:var(--cream);" onclick="showPage('svc-logo')">Explore Logo Design Services</button>
+            <button class="btn-outline" style="border-color:var(--green);color:var(--green);" onclick="showPage('blog')">← Back to Blog</button>
+          </div>
+        </div>
+      </section>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-logo')">Logo Design</a></li><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       BLOG POST 4
+  ══════════════════════════════ -->
+  <div id="page-blog-4" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Website · January 15, 2026</p>
+        <h1 class="section-title">5 Website Mistakes That Are Costing You Customers</h1>
+        <p class="section-body">Your website might be turning visitors away without you knowing. Here are the most common issues — and exactly how to fix them.</p>
+      </div>
+      <section style="background:var(--white);padding:80px 60px;">
+        <div style="max-width:760px;margin:0 auto;">
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Your website is often the first real impression a potential customer gets of your business. If it's slow, confusing, or unconvincing, they'll leave — and most won't come back. The frustrating part is that the issues driving them away are usually invisible to you because you're too close to your own business to see them.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Here are the five website mistakes we see most often — and what to do about each one.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">1. It Takes Too Long to Load</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">If your website takes more than three seconds to load, you're losing a significant percentage of your visitors before they even see your content. Page speed is also a ranking factor for Google, so a slow site hurts your SEO too. Compress your images, minimize unnecessary code, and consider a faster hosting provider.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">2. Your Value Proposition Isn't Clear</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Within five seconds of landing on your homepage, a visitor should be able to answer: what does this business do, who is it for, and why should I choose them? If that's not immediately obvious from your headline and hero section, you'll lose people before they scroll.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">3. There's No Clear Call to Action</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Every page on your website should guide the visitor toward a specific action — whether that's booking a call, filling out a form, or making a purchase. If your pages end without a clear, prominent CTA, you're leaving conversions on the table. Make it obvious what you want people to do next.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">4. It Doesn't Work on Mobile</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">More than half of all web traffic now comes from mobile devices. If your website isn't fully responsive — meaning it looks and functions beautifully on a phone — you're delivering a poor experience to the majority of your visitors. Pull up your website on your phone right now and see what you find.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">5. It Doesn't Build Trust</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);">People buy from businesses they trust. Does your website have testimonials or reviews? A clear About page that shows the people behind the business? A professional, polished design that signals you take your work seriously? Trust signals are often the difference between a visitor who bounces and one who reaches out.</p>
+          <div style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;">
+            <button class="btn-primary" style="background:var(--green);color:var(--cream);" onclick="showPage('svc-web')">Learn About Website Building</button>
+            <button class="btn-outline" style="border-color:var(--green);color:var(--green);" onclick="showPage('blog')">← Back to Blog</button>
+          </div>
+        </div>
+      </section>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-web')">Website Building</a></li><li><a onclick="showPage('svc-seo')">SEO</a></li><li><a onclick="showPage('svc-logo')">Logo Design</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       BLOG POST 5
+  ══════════════════════════════ -->
+  <div id="page-blog-5" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Brand Awareness · January 5, 2026</p>
+        <h1 class="section-title">How to Build Brand Awareness on a Budget Without Sacrificing Quality</h1>
+        <p class="section-body">You don't need a massive budget to get noticed. These smart, cost-effective strategies can help you build a presence that sticks.</p>
+      </div>
+      <section style="background:var(--white);padding:80px 60px;">
+        <div style="max-width:760px;margin:0 auto;">
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">One of the most common misconceptions in marketing is that building brand awareness requires a big budget. It doesn't. What it requires is consistency, strategy, and a genuine understanding of who you're trying to reach. The businesses that build the strongest brands aren't always the ones spending the most — they're the ones showing up most consistently in the right places.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">Start With a Clear Brand Identity</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Before you spend a single dollar on awareness, make sure you know exactly what you want people to be aware of. What does your brand stand for? What makes you different? What feeling do you want to evoke? Without that clarity, any awareness you build will be unfocused and hard to sustain.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">Own One or Two Channels Completely</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">The biggest mistake small businesses make with brand awareness is spreading themselves too thin. They try to be on every platform, post everywhere, and end up doing nothing particularly well. Instead, identify where your ideal customers actually spend their time and go deep on one or two channels. Do that exceptionally well before you expand.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">Create Content That Genuinely Helps</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">The most cost-effective awareness strategy is content marketing — writing blog posts, recording videos, or sharing tips that genuinely help your audience. This builds trust, improves your SEO, and positions you as an authority in your field. The key is consistency: showing up regularly with content that serves your audience, not just promotes your business.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">Leverage Your Existing Customers</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);">Your happiest customers are your best marketers. Encourage reviews, testimonials, and referrals. Create a simple referral program. Share client success stories (with permission). Word-of-mouth is still the most trusted form of marketing — and it costs you nothing but the quality of your work and the relationships you build.</p>
+          <div style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;">
+            <button class="btn-primary" style="background:var(--green);color:var(--cream);" onclick="showPage('svc-brand-awareness')">Explore Brand Awareness Services</button>
+            <button class="btn-outline" style="border-color:var(--green);color:var(--green);" onclick="showPage('blog')">← Back to Blog</button>
+          </div>
+        </div>
+      </section>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-brand-awareness')">Brand Awareness</a></li><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-seo')">SEO</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       BLOG POST 6
+  ══════════════════════════════ -->
+  <div id="page-blog-6" class="page">
+    <div class="page-content">
+      <div class="page-hero">
+        <p class="section-eyebrow">Strategy · December 20, 2025</p>
+        <h1 class="section-title">From Idea to Identity: The Complete Guide to Building a Brand From Scratch</h1>
+        <p class="section-body">Starting a new business? Here's the step-by-step process we use with clients to build a brand identity that's built to last.</p>
+      </div>
+      <section style="background:var(--white);padding:80px 60px;">
+        <div style="max-width:760px;margin:0 auto;">
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Starting a new business is one of the most exciting things a person can do. But in the rush of getting everything off the ground — the legal setup, the finances, the products or services — brand identity often gets treated as an afterthought. A quick logo, a generic color scheme, a website thrown together in a weekend. Then, months later, there's a painful rebrand.</p>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">We've walked dozens of businesses through the brand-building process, and we've learned that the time spent getting it right from the start pays dividends for years. Here's the framework we use.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">Step 1: Define Your Purpose</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Every great brand starts with a clear purpose — the WHY behind the business. Not just what you sell, but why it matters, who it helps, and what change you want to create in the world or in your customers' lives. Write this down in one or two sentences. This is your north star.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">Step 2: Know Your Audience Deeply</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">The most effective brands are built with a specific person in mind. Who is your ideal customer? What do they care about? What problems keep them up at night? What language do they use? The more specific you can be, the more powerfully your brand will resonate with the people you most want to reach.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">Step 3: Find Your Position</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);margin-bottom:28px;">Study your competitors — not to copy them, but to find the gap. What are they doing well? What are they missing? Where is there an unmet need or an underserved audience? Your positioning is the unique space your brand occupies in the market, and it's what makes you the obvious choice for your ideal customer.</p>
+          <h2 style="font-family:'Raleway',sans-serif;font-weight:900;font-size:26px;letter-spacing:-1px;color:var(--green);margin:40px 0 16px;">Step 4: Build Your Visual Identity</h2>
+          <p style="font-weight:300;font-size:17px;line-height:1.9;color:var(--text-soft);">Once your strategy is solid, it's time to translate it into visuals. Your logo, color palette, typography, and design style should all reflect your purpose, your audience, and your positioning. This is where a professional designer can make a significant difference — not just in aesthetics, but in strategic alignment. Done well, your visual identity will do a huge amount of communication work for you before a single word is read.</p>
+          <div style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;">
+            <button class="btn-primary" style="background:var(--green);color:var(--cream);" onclick="showPage('svc-brand-strategy')">Start With Brand Strategy</button>
+            <button class="btn-outline" style="border-color:var(--green);color:var(--green);" onclick="showPage('blog')">← Back to Blog</button>
+          </div>
+        </div>
+      </section>
+      <footer><div class="footer-grid"><div><div class="footer-logo"><div class="why">WHY.</div><div class="sub">Consultancy</div></div><p class="footer-desc">A full-service brand and digital consultancy.</p></div><div class="footer-col"><h4>Navigate</h4><ul><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a onclick="showPage('svc-brand-strategy')">Brand Strategy</a></li><li><a onclick="showPage('svc-logo')">Logo Design</a></li><li><a onclick="showPage('svc-web')">Website Building</a></li></ul></div><div class="footer-col"><h4>Connect</h4><ul><li><a onclick="showPage('contact')">Contact</a></li></ul></div></div><div class="footer-bottom"><p>©2024 WHY. Consultancy. All Rights Reserved.</p><p>Privacy Policy</p></div></footer>
+    </div>
+  </div>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    function showPage(name) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      const target = document.getElementById('page-' + name);
+      if (target) target.classList.add('active');
+      document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+      const navMap = {
+        'home': 'nav-home', 'about': 'nav-about',
+        'about-us': 'nav-about-us', 'portfolio': 'nav-portfolio',
+        'services': 'nav-services', 'blog': 'nav-blog', 'contact': 'nav-contact',
+        'svc-brand-strategy': 'nav-services', 'svc-brand-awareness': 'nav-services',
+        'svc-seo': 'nav-services', 'svc-logo': 'nav-services', 'svc-web': 'nav-services',
+        'blog-1': 'nav-blog', 'blog-2': 'nav-blog', 'blog-3': 'nav-blog',
+        'blog-4': 'nav-blog', 'blog-5': 'nav-blog', 'blog-6': 'nav-blog
